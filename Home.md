@@ -11,8 +11,10 @@ _JKL-Guide on keväällä 2020 toteutettu React-pohjainen web-sovellus, joka kä
 ## NPM-paketit
 
 ## Apuohjelmat
-
-## Digital Ocean
+* GitHubin repo
+* Digital Ocean
+* MongoDB Compass
+* Insomnia
 
 ## Pohdintaa ryhmätyöstä
 * [Päiväkirja](https://github.com/punkkaridude/jkl-guide-mern/blob/master/diary.md)
