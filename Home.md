@@ -15,7 +15,7 @@ _JKL-Guide on keväällä 2020 toteutettu React-pohjainen web-sovellus, joka kä
 ## Digital Ocean
 
 ## Pohdintaa ryhmätyöstä
- [Päiväkirja](https://github.com/punkkaridude/jkl-guide-mern/blob/master/diary.md)
+* [Päiväkirja](https://github.com/punkkaridude/jkl-guide-mern/blob/master/diary.md)
 -------------------------
 
 
