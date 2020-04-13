@@ -1,1 +1,0 @@
-> Hyvä tulee ku ite tekee
