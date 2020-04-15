@@ -10,17 +10,17 @@ JKL-guiden perustoiminta perustuu vahvasti karttakomponentin ympärille. Tiivist
 Erilliselle adminkäyttäjälle lisättiin perustoimintojen lisäksi muutamia hallinnollisia työkaluja. NÄISTÄ KUVAUS TÄHÄN
 
 ## MERN-stack
-Päätimme vähäisestä kokemuksesta huolimatta rakentaa sovelluksemme MERN-Stackin avulla, sillä se on nykypäivän sovelluskehityksen kentällä yksi käytetyimmistä tekniikoista. MERN on JavaScript-pohjainen fullstack-"pino" joka käsittää neljä eri päätekniikkaa:
+Päätimme vähäisestä kokemuksesta huolimatta rakentaa sovelluksemme MERN-Stackin avulla. MERN se on nykypäivän sovelluskehityksen kentällä yksi käytetyimmistä sovelluspinoista, joten siihen tutustuminen on ammattitaitomme kannalta hyödyllistä. Tämä paljon puhuttu MERN-stack on siis on JavaScript-pohjainen fullstack-"pino" joka käsittää neljä eri päätekniikkaa ja niihin yhteensopivia ulkoisia lisäosia. Lisäosiin on rakenneltu valmiita toiminnallisuuksia, joita voidaan käyttää sovelluksessa NPM (Node Packet Manager) -kirjastojen kautta. Käyttämiämme NPM-työkaluja esitellään myöhemmin tässä raportissa, mutta aluksi esittelemme MERNin neljä päätekniikkaa.
 
 #### **MONGODB**
 MongoDB on avoimeen lähdekoodiin perustuva NoSQL-tietokantaohjelma, jossa annettua tietoa käsitellään objekteina, eikä relaatiotietokannoista tuttuina taulukkoina. MongoDB:ssä tietorakenteiden muuttaminen jälkikäteen on siis objektirakenteen takia helpompaa kuin relaatiotietokannoissa. MongoDB on myös yhteensopiva oliopohjaisten ohjelmointikielten kanssa. Tässä sovelluksessa MongoDB-tietokantaan talletettiin käyttäjätietoja, kirjautumissessioita, kartalla näkyviä palveluita, käyttäjän lisäämiä suosikkeja sekä myös FAQ-sivulle sisällytettyjä kysymyksiä.
 
-**EXPRESS**
+#### **EXPRESS**
 
-**REACT.JS**
+#### **REACT.JS**
 
-**NODE.JS**
-
+#### **NODE.JS**
+Node.js on avoimeen lähdekoodiin perustuva ympäristö, jonka avulla JavaScript-koodia voidaan suorittaa suoraan palvelimella ilman erillistä selaimeen upotettua JavaScript-moottoria. Nodeen sisältyy myös laaja NPM-paketinhallinta, joka sisältää valtavan valikoiman erilaisia snippettejä ja apuvälineitä koodaamisen yksinkertaistamiseksi. Noden palvelinta varten kyhäsimme oman server.js -tiedoston johon on määritelty esimerkiksi sovelluksen sisäisiä reittejä, mitä porttia kehitysserveri käyttää ja yhteys luomaamme MongoDB-tietokantaan. 
 
 
 ## Tärkeimpiä NPM-paketteja
@@ -31,7 +31,7 @@ MongoDB on avoimeen lähdekoodiin perustuva NoSQL-tietokantaohjelma, jossa annet
 * Mongoose
 * Passport
 * Axios
-
+* Cookie parser
 
 ## Apuohjelmia ja muuta toimintaa tukevaa 
 * GitHubin repo
