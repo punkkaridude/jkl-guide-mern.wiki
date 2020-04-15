@@ -32,6 +32,8 @@ Node.js on avoimeen lähdekoodiin perustuva ympäristö, jonka avulla JavaScript
 * Passport
 * Axios
 * Cookie parser
+* Spring
+* ForumSmall
 
 ## Apuohjelmia ja muuta toimintaa tukevaa 
 * GitHubin repo
