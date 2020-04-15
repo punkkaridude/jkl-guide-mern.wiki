@@ -12,7 +12,7 @@ Erilliselle adminkäyttäjälle lisättiin perustoimintojen lisäksi muutamia ha
 ## MERN-stack
 Päätimme vähäisestä kokemuksesta huolimatta rakentaa sovelluksemme MERN-Stackin avulla, sillä se on nykypäivän sovelluskehityksen kentällä yksi käytetyimmistä tekniikoista. MERN on JavaScript-pohjainen fullstack-"pino" joka käsittää neljä eri päätekniikkaa:
 
-### **MONGODB**
+#### **MONGODB**
 MongoDB on avoimeen lähdekoodiin perustuva NoSQL-tietokantaohjelma, jossa annettua tietoa käsitellään objekteina, eikä relaatiotietokannoista tuttuina taulukkoina. MongoDB:ssä tietorakenteiden muuttaminen jälkikäteen on siis objektirakenteen takia helpompaa kuin relaatiotietokannoissa. MongoDB on myös yhteensopiva oliopohjaisten ohjelmointikielten kanssa. Tässä sovelluksessa MongoDB-tietokantaan talletettiin käyttäjätietoja, kirjautumissessioita, kartalla näkyviä palveluita, käyttäjän lisäämiä suosikkeja sekä myös FAQ-sivulle sisällytettyjä kysymyksiä.
 
 **EXPRESS**
