@@ -11,7 +11,7 @@ Navikomponenttiin on määritelty erilaisten CSS-nätitysten lisäksi kiinteät,
 
 * **footer.jsx**
 
-Footerissa ei ole juurikaan nähtävää, joskin tässä osassa sivua React-komponenttien käytön yksinkertaisuus on esitelty mainiosti. Importissa on tuotu jokainen SVG-ikoni erillisenä, nimettynä komponenttina kuvakirjastosta ja näihin on jäljempänä viitattu vain <Komponentin nimi /> -tagilla. Simple!
+Footerissa ei ole juurikaan nähtävää, joskin tässä osassa sivua React-komponenttien käytön yksinkertaisuus on esitelty mainiosti. Importissa on tuotu jokainen SVG-ikoni erillisenä, nimettynä komponenttina kuvakirjastosta ja näihin on jäljempänä viitattu vain < Komponentin nimi /> -tagilla. Simple!
 
 * **home.jsx**
 
