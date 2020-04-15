@@ -1,6 +1,12 @@
 # FRONTEND-toimenpiteet pähkinänkuoressa
 
 #### KOMPONENTIT (Components)
+* **home.jsx**
+
+* **login.jsx**
+
+* **register.jsx**
+
 * **nav.jsx**
 
 Kotinäkymän jälkeen aukeava sovelluksen pääleiska on varsin staattinen, sillä sekä navbar että footer pysyvät miltei muuttumattomina sovelluksen käytön aikana. Miltei ainoa käyttäjälle asti näkyvä komponentin sisäinen muutos on, kun navbarin otsikoksi välitetään selattavan sivun nimi {props.sitename}-viittauksen avulla. Myös kirjautuneen käyttäjän tunnus näkyy palkissa user.username -viittauksen kautta. 
@@ -12,12 +18,6 @@ Navikomponenttiin on määritelty erilaisten CSS-nätitysten lisäksi kiinteät,
 * **footer.jsx**
 
 Footerissa ei ole juurikaan nähtävää, joskin tässä osassa sivua React-komponenttien käytön yksinkertaisuus on esitelty mainiosti. Importissa on tuotu jokainen SVG-ikoni erillisenä, nimettynä komponenttina kuvakirjastosta ja näihin on jäljempänä viitattu vain < Komponentin nimi /> -tagilla. Simple!
-
-* **home.jsx**
-
-* **login.jsx**
-
-* **register.jsx**
 
 * **add-favorite.jsx**
 
