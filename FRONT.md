@@ -3,7 +3,17 @@
 #### KOMPONENTIT (Components)
 * **nav.jsx**
 
-* mapapp.jsx
+* **mapapp.jsx**
+
+* **footer.jsx**
+
+* **home.jsx**
+
+* **login.jsx**
+
+* **register.jsx**
+
+* **add-favorite.jsx**
 
 #### PALVELUT (Services)
 loreem loreem
