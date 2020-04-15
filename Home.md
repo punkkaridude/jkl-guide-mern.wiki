@@ -16,11 +16,15 @@ Päätimme vähäisestä kokemuksesta huolimatta rakentaa sovelluksemme MERN-Sta
 MongoDB on avoimeen lähdekoodiin perustuva NoSQL-tietokantaohjelma, jossa annettua tietoa käsitellään objekteina, eikä relaatiotietokannoista tuttuina taulukkoina. MongoDB:ssä tietorakenteiden muuttaminen jälkikäteen on siis objektirakenteen takia helpompaa kuin relaatiotietokannoissa. MongoDB on myös yhteensopiva oliopohjaisten ohjelmointikielten kanssa. Tässä sovelluksessa MongoDB-tietokantaan talletettiin käyttäjätietoja, kirjautumissessioita, kartalla näkyviä palveluita, käyttäjän lisäämiä suosikkeja sekä myös FAQ-sivulle sisällytettyjä kysymyksiä.
 
 #### **EXPRESS**
+Express on nopeaksi ja kevyeksi kehuttu Node.js:n serveri-frameworkki joka on suunniteltu single- multi- ja hybdrid-page -web-applikaatioille ja mobiilisovelluksille. Se mahdollistaa backend-funktioiden toimivuuden sovelluksessa, mutta mahdollistaa kuitenkin myös perinteisten Node.js-ominaisuuksien käytön niiden ohella. Expressiin voidaan liittää useita apuohjelmia ja väliohjelmia. **MITEN EXPRESSIÄ KÄYTETÄÄN MEIDÄN SOFTASSA?**
+
 
 #### **REACT.JS**
 
+React.js on Facebookin kehittäjien toteuttama ja ylläpitämä JavaScript-kirjasto, joka toimii pohjana web-käyttöliittymissä ja myös sille on tarjolla useita erilaisia sovelluskirjastoja. React-käyttöliittymä perustuu sisäiseen DOM-puuhun ja erillisiin sovelluksen komponentteihin, joista jokainen komponentti renderöi itsensä näkyville tarvittaessa. Reactin nopeus perustuu siihen, että DOM-puusta muutetaan vaan tarvittavia osia kerrallaan, eikä kokonaista sivulatausta tarvitse tehdä ellei sitä erikseen tarvita. Yleisenä kielenä Reactin rakentelussa käytetään JSX:ää, jolla komponentit useimmiten kirjoitetaan. JSX:n syntaksi on hyvin samankaltainen kuin puhtaassa JavaScriptissä. 
+
 #### **NODE.JS**
-Node.js on avoimeen lähdekoodiin perustuva ympäristö, jonka avulla JavaScript-koodia voidaan suorittaa suoraan palvelimella ilman erillistä selaimeen upotettua JavaScript-moottoria. Nodeen sisältyy myös laaja NPM-paketinhallinta, joka sisältää valtavan valikoiman erilaisia snippettejä ja apuvälineitä koodaamisen yksinkertaistamiseksi. Noden palvelinta varten kyhäsimme oman server.js -tiedoston johon on määritelty esimerkiksi sovelluksen sisäisiä reittejä, mitä porttia kehitysserveri käyttää ja yhteys luomaamme MongoDB-tietokantaan. 
+Node.js on avoimeen lähdekoodiin perustuva ohjelmistoalusta, jolla voidaan rakentaa skaalautuvia verkkosovelluksia. Noden avulla JavaScript-koodia voidaan suorittaa suoraan palvelimella ilman erillistä selaimeen upotettua JavaScript-moottoria. Nodeen sisältyy myös laaja NPM-paketinhallinta, joka sisältää valtavan valikoiman erilaisia snippettejä ja apuvälineitä koodaamisen yksinkertaistamiseksi. Noden palvelinta varten kyhäsimme oman server.js -tiedoston johon on määritelty esimerkiksi sovelluksen sisäisiä reittejä, mitä porttia kehitysserveri käyttää ja yhteys luomaamme MongoDB-tietokantaan. 
 
 
 ## Tärkeimpiä NPM-paketteja
