@@ -3,6 +3,8 @@
 #### KOMPONENTIT (Components)
 * **home.jsx**
 
+Home.jsx toimii landing pagena, josta sovelluksen käyttö alkaa. Animoitu SVG-muotoinen JklGuideLogo toistuu sekä landerissä että rekisteröinti- ja sisäänkirjautumissivulla. Otsikko ja sisään feidaavat buttonit on animoitu käyttäen react-spring -paketin tarjoamaa animaatiomahdollisuutta. Käytössä on myös react-router-dom -paketti, jonka kautta linkkiviittaukset on helppo tehdä käyttäen vain < Link to="/X" > -tagia.
+
 * **login.jsx**
 
 * **register.jsx**
