@@ -38,6 +38,7 @@ Node.js on avoimeen lähdekoodiin perustuva ympäristö, jonka avulla JavaScript
 ## Apuohjelmia ja muuta toimintaa tukevaa 
 * GitHubin repo
 * Digital Ocean
+* Firebase
 * MongoDB Compass
 * Insomnia
 
