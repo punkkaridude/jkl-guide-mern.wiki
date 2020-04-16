@@ -40,10 +40,16 @@ Node.js on avoimeen lähdekoodiin perustuva ohjelmistoalusta, jolla voidaan rake
 * ForumSmall
 
 ## Apuohjelmia ja muuta toimintaa tukevaa 
+* Discord
+Hoidimme poikkeuksellisen koronatilanteen vuoksi koko projektin täysin etänä. Kokoonnuimme useita kertoja viikossa Discordiin voice chattiin pitämään palaveria ja tekemään projektitöitä yhdessä. Myös neuvojen jakaminen onnistui näin reaaliajassa ja hyödynsimme paljon myös näytönjako-ominaisuutta. Sovitut ajat Discord-kokoontumisiin auttoivat myös pysymään ruodussa projektin edistämisen kanssa.
+* MS Teams
+Teamsia ja siellä olevaa "Web-projekti 2"-tiimiä hyödynnettiin projektin aikana palaveriaikojen ulkopuolisista asioista tiedottamiseen ja tuntikirjanpitoon. Tapasimme ilmoittaa Teamssissa myös mahdollisista sairaspoissaoloista ja tallettaa hyödyllisiä linkkejä kanavalta löytyvään chattiin.
 * GitHubin repo
-* Digital Ocean
-* Firebase
+Talletimme kaiken työhön liittyvän koodin sekä dokumentaation Kristianin GitHubiin, jotta versionhallinta olisi ajantasaista ja koodi muokattavissa useammalta koneelta yhtäaikaa. Tämä projekti olikin oivallinen tapa tuoda varmuutta omiin Git-taitoihin ja päästä käyttämään ympäristöä ns. oikeassa projektityöskentelyssä
 * MongoDB Compass
+MongoDB Compass on oivallinen työkalu Puttyn avulla luomamme tietokannan tarkasteluun ja sen sisältävien tietojen reaaliaikaiseen muokkaukseen. MongoDB Compassilla pystyimme myös nopeasti demottamaan sivulla olevia toimintoja esim. käyttäjän ja palveluitten lisäyksen osalta, sillä onnistuneesti lisätty data tuli Compassiin näkyviin heti kun toiminto oli tehty. Myös dataan lipsahtaneitten kirjoitusvirheitten korjaaminen tätä kautta oli nopeaa!
+* Digital Ocean
+Pystytimme projektin aluksi palvelimen DigitalOceaniin tietokannan säilyttämistä varten ja loimme sen käyttöä varten myös private keyn, jotta autentikointi onnistuisi sen avulla. Loimme Digital Oceaniin myös kullekin henkilökohtaiset käyttäjätunnukset ja salasanat. 
 * Insomnia
 
 ## Pohdintaa ryhmätyöstä
