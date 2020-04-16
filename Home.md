@@ -33,6 +33,7 @@ Node.js on avoimeen lähdekoodiin perustuva ohjelmistoalusta, jolla voidaan rake
 * Bootstrap
 * Express
 * Mongoose
+* Bcrypt
 * Passport
 * Axios
 * Cookie parser
