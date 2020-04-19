@@ -7,10 +7,12 @@ Home.jsx toimii landing pagena, josta sovelluksen käyttö alkaa. Animoitu SVG-m
 
 * **login.jsx**
 
+Login-sivu toimii käyttäjän autentikoinnissa AuthService.jsx:n kanssa. Kirjautumispainiketta painettaessa OnLogin()-funktio välittää kirjautumistiedot AuthServicen login-metodille, joka tarkistaa passportin avulla, täsmäävätkö annetut kirjautumistiedot tietokannassa oleviin parametreihin. Login-sivulla tapahtuva kirjautumistoiminta määrittelee myös sen, mitkä reitit käyttäjälle näkyvät kirjautumisen jälkeen. 
 
 
 * **register.jsx**
 
+Myös rekisteröintisivu hyödyntää aiemmin mainittua AuthService-palvelua käyttäjän todentamiseen. Annetut tiedot välitetään AuthServicen register-metodille, joka lähettää ne tietokantaan POST-metodina. Jokainen uusi käyttäjä määritellään automaattisesti rooliltaan peruskäyttäjäksi. Rekisteröintisivu myös tarkistaa tietojen lähetyksen yhteydessä, matchaavatko annetut salasanat toisiinsa. 
 
 
 * **nav.jsx**
@@ -21,11 +23,17 @@ Navikomponenttiin on määritelty erilaisten CSS-nätitysten lisäksi kiinteät,
 
 * **mapapp.jsx**
 
+Mapapp-komponentti perustuu hyvin laajasti ReactMapGL-pakettiin, johon on sisäänrakennettu miltei kaikki se, mitä karttaelementin rakentamiseen tarvitaan. Karttaelementtiin on sidottu myös erillinen hakupalkki, jonka kautta voidaan hakea tietokantaan lisättyä dataa getResults()-metodin avulla. Tämä haettu data toistetaan kartalla markkereina, joita klikkaamalla aukeaa erillinen pop-up-ikkuna kohteen tiedoista. Popupin sisältä löytyvällä sydänpainikkeella kohde voidaan lisätä suosikkeihin favorite-komponentin avulla.
+
+* **add-favorite.jsx**
+
+
+
 * **footer.jsx**
 
 Footerissa ei ole juurikaan nähtävää, joskin tässä osassa sivua React-komponenttien käytön yksinkertaisuus on esitelty mainiosti. Importissa on tuotu jokainen SVG-ikoni erillisenä, nimettynä komponenttina kuvakirjastosta ja näihin on jäljempänä viitattu vain < Komponentin nimi /> -tagilla. Simple!
 
-* **add-favorite.jsx**
+
 
 #### PALVELUT (Services)
 loreem loreem
