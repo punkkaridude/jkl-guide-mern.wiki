@@ -4,6 +4,8 @@
 
 _JKL-Guide on keväällä 2020 toteutettu React-pohjainen web-sovellus, joka käyttää laajalla skaalalalla erilaisia asiakas- ja palvelinpään tekniikoita. Tekemämme sovellus on oleellinen osa Web-projekti 2 -opintojaksoa (TTMSS0700) ja tätä sovellusta on valmisteltu jo syksyllä 2019 Web-palvelun määrittely ja suunnittelu -opintojaksolla (TTMS0600). Kevään opintojakson vastaavana opettajana toimii Ari Rantala. Projektityöryhmään kuuluvat TTV18S2 -ryhmän opiskelijat Kristian Jeskanen, Iina Kolari sekä Veeti Viinikka. Sovelluksen työstö aloitettiin 3.3.2020 ja se esiteltiin raportteineen 21.4.2020._
 
+***
+
 ## Sovelluksen toiminnallinen kuvaus
 JKL-guiden perustoiminta perustuu vahvasti karttakomponentin ympärille. Tiivistetysti sovelluksen tarkoituksena on, että jyväskyläläisiä kohteita voi etsiä hakusanalla ja tulostaa hakutulokset markkereina karttakomponenttiin. Sovellus toimii rajoitetusti ilman kirjautumista näyttäen lähinnä karttakomponentin ja FAQ-osion, mutta sisäänkirjautuneella peruskäyttäjällä on käytössään suurempi skaala toimintoja. Kirjautuneella käyttäjällä on esimerkiksi mahdollisuus lisätä kohteita omiin suosikkeihin ja käyttäjä myös ehdottaa uusia kohteita lisättäväksi palveluun. Peruskäyttäjän on mahdollista muokata myös omia käyttäjätietojaan suoraan käyttöliittymästä käsin. Loimme myös erillisen roolin Admin-käyttäjälle, jolla on omasta käyttöliittymästään pääsy hallintasivulle. Admin toolissa tuli lopulta näkymään vain lista kaikista palveluun lisätyistä käyttäjistä rooleineen sekä listaus kaikista palveluun lisätyistä kohteista. Admin tooliin on myöhemmässä vaiheessa mahdollista lisätä toiminnallisuutta esimerkiksi lisätyn datan poistamiseksi suoraan UI:stä käsin, mutta tähän aikamme ei tällä kertaa riittänyt.
 
