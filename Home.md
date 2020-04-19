@@ -40,8 +40,7 @@ Fronttipään tyylimäärittelyt on tehty pääasiallisesti Bootstrapin avulla.
 * **Express**
 
 Expressiä käytetään serveri-frameworkina.
-* ** Mongoose**
-
+* **Mongoose**
 Mongoosen avulla otetaan yhteys MongoDB-tietokantaan jotta siellä olevaa dataa voidaan mallintaa sovellukseen.
 * **Bcrypt**
 
