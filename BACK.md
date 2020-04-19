@@ -1,4 +1,3 @@
-# BACKEND-toimenpiteet pähkinänkuoressa
 
 #### KOMPONENTIT (Components)
 
