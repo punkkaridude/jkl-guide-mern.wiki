@@ -27,7 +27,7 @@ Mapapp-komponentti perustuu hyvin laajasti ReactMapGL-pakettiin, johon on sisä�
 
 #### **add-favorite.jsx**
 
-Suosikkien lisäyksessä on hyödynnetty FontAwesome-kirjaston tarjoamia SVG-ikoneita, jotta sydänikonin kanssa puljaaminen olisi mahdollisimman yksinkertaista. Ikonille on alustettu kaksi erillistä tyyliä, isFavorite ja notFavorited, joiden perusteella sydän muuttuu joko harmaaksi tai punaiseksi sen staten perusteella. 
+Suosikkien lisäyksessä on hyödynnetty FontAwesome-kirjaston tarjoamia SVG-ikoneita, jotta sydänikonin kanssa puljaaminen olisi mahdollisimman yksinkertaista. Ikonille on alustettu kaksi erillistä tyyliä, isFavorite ja notFavorited, joiden perusteella sydän muuttuu joko harmaaksi tai punaiseksi sen staten perusteella. Data välitetään postFavorite()-klikkieventillä eteenpäin siten, että suosikkibjekti lisätään käyttäjän ID:n mukana tietokannan suosikki-collectioniin. Sydänikonia uudelleen klikkaamalla objekti poistuu tietokannasta.
 
 
 #### **footer.jsx**
