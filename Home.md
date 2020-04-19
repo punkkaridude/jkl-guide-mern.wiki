@@ -25,49 +25,49 @@ Node.js on avoimeen lähdekoodiin perustuva ohjelmistoalusta, jolla voidaan rake
 
 
 ## Tärkeimpiä NPM-paketteja
-# **React ja react-dom**
+#### **React ja react-dom**
 
 React-pakettia käytetään react-komponenttien määrittelemisessä. Tämän lisäksi asennettu react-dom hallitsee verkkosivulla näkyviä DOM-elementtejä.
-* **MapGL**
+#### **MapGL**
 
 Tätä pakettia käytetään sivuston MapBox-karttaelementin näyttämisessä.
-* **Bootstrap**
+#### **Bootstrap**
 
 Fronttipään tyylimäärittelyt on tehty pääasiallisesti Bootstrapin avulla.
-* **Express**
+#### **Express**
 
 Expressiä käytetään serveri-frameworkina.
-* **Mongoose**
+#### **Mongoose**
 
 Mongoosen avulla otetaan yhteys MongoDB-tietokantaan jotta siellä olevaa dataa voidaan mallintaa sovellukseen.
-* **Bcrypt**
+#### **Bcrypt**
 
 BCryptin avulla annettuja salasanoja voidaan kääntää hashattuun, turvalliseen muotoon jotta ne eivät näy edes tietokannassa salaamattomana.
-* **Passport**
+#### **Passport**
 
 Passport on Expressin kanssa yhteensopiva autentikointityökalu, jolla voi suojata sovelluksen reittejä kirjautumattomilta käyttäjiltä.
-* **Axios**
+#### **Axios**
 
 Tällä työkalulla hallitaan HTTP-pyyntöjä ja haetaan dataa tietokannasta
-* **Spring**
+#### **Spring**
 
 Spring on animaatiokirjasto, jonka avulla käyttöliittymän elementtien pienet animaatiot määriteltiin.
 
 
 ## Apuohjelmia ja muuta toimintaa tukevaa 
-* **Discord**
+#### **Discord**
 
 Hoidimme poikkeuksellisen koronatilanteen vuoksi koko projektin täysin etänä. Kokoonnuimme useita kertoja viikossa Discordiin voice chattiin pitämään palaveria ja tekemään projektitöitä yhdessä. Myös neuvojen jakaminen onnistui näin reaaliajassa ja hyödynsimme paljon myös näytönjako-ominaisuutta. Sovitut ajat Discord-kokoontumisiin auttoivat myös pysymään ruodussa projektin edistämisen kanssa.
-* **MS Teams**
+#### **MS Teams**
 
 Teamsia ja siellä olevaa "Web-projekti 2"-tiimiä hyödynnettiin projektin aikana palaveriaikojen ulkopuolisista asioista tiedottamiseen ja tuntikirjanpitoon. Tapasimme ilmoittaa Teamssissa myös mahdollisista sairaspoissaoloista ja tallettaa hyödyllisiä linkkejä kanavalta löytyvään chattiin.
-* **GitHubin repo**
+#### **GitHubin repo**
 
 Talletimme kaiken työhön liittyvän koodin sekä dokumentaation Kristianin GitHubiin, jotta versionhallinta olisi ajantasaista ja koodi muokattavissa useammalta koneelta yhtäaikaa. Tämä projekti olikin oivallinen tapa tuoda varmuutta omiin Git-taitoihin ja päästä käyttämään ympäristöä ns. oikeassa projektityöskentelyssä
-* **MongoDB Compass**
+#### **MongoDB Compass**
 
 MongoDB Compass on oivallinen työkalu Puttyn avulla luomamme tietokannan tarkasteluun ja sen sisältävien tietojen reaaliaikaiseen muokkaukseen. MongoDB Compassilla pystyimme myös nopeasti demottamaan sivulla olevia toimintoja esim. käyttäjän ja palveluitten lisäyksen osalta, sillä onnistuneesti lisätty data tuli Compassiin näkyviin heti kun toiminto oli tehty. Myös dataan lipsahtaneitten kirjoitusvirheitten korjaaminen tätä kautta oli nopeaa!
-* **Digital Ocean**
+#### **Digital Ocean**
 
 Pystytimme projektin aluksi palvelimen DigitalOceaniin tietokannan säilyttämistä varten ja loimme sen käyttöä varten myös private keyn, jotta autentikointi onnistuisi sen avulla. Loimme Digital Oceaniin myös kullekin henkilökohtaiset käyttäjätunnukset ja salasanat. Digital Oceanin turvallisuuden kanssa meinasi olla pientä häikkää ja saimme useampaankin kertaan tietoa siitä, että palvelintamme olisi käytetty epäilyttävään toimintaan. Lopulta suojasimme tietokantaa ottamalla myös palomuuri käyttöön.
 
