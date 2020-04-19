@@ -28,17 +28,34 @@ Node.js on avoimeen lähdekoodiin perustuva ohjelmistoalusta, jolla voidaan rake
 
 
 ## Tärkeimpiä NPM-paketteja
-* React
-* React-map-gl
+* React ja react-dom
+
+React-pakettia käytetään react-komponenttien määrittelemisessä. Tämän lisäksi asennettu react-dom hallitsee verkkosivulla näkyviä DOM-elementtejä.
+* MapGL
+
+Tätä pakettia käytetään sivuston MapBox-karttaelementin näyttämisessä.
 * Bootstrap
+
+Fronttipään tyylimäärittelyt on tehty pääasiallisesti Bootstrapin avulla.
 * Express
+
+Expressiä käytetään serveri-frameworkina.
 * Mongoose
+
+Mongoosen avulla otetaan yhteys MongoDB-tietokantaan jotta siellä olevaa dataa voidaan mallintaa sovellukseen.
 * Bcrypt
+
+BCryptin avulla annettuja salasanoja voidaan kääntää hashattuun, turvalliseen muotoon jotta ne eivät näy edes tietokannassa salaamattomana.
 * Passport
+
+Passport on Expressin kanssa yhteensopiva autentikointityökalu, jolla voi suojata sovelluksen reittejä kirjautumattomilta käyttäjiltä.
 * Axios
-* Cookie parser
+
+Tällä työkalulla hallitaan HTTP-pyyntöjä ja haetaan dataa tietokannasta
 * Spring
-* ForumSmall
+
+Spring on animaatiokirjasto, jonka avulla käyttöliittymän elementtien pienet animaatiot määriteltiin.
+
 
 ## Apuohjelmia ja muuta toimintaa tukevaa 
 * **Discord**
