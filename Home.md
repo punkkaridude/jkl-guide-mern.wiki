@@ -48,7 +48,7 @@ BCryptin avulla annettuja salasanoja voidaan kääntää hashattuun, turvallisee
 Passport on Expressin kanssa yhteensopiva autentikointityökalu, jolla voi suojata sovelluksen reittejä kirjautumattomilta käyttäjiltä.
 #### **Axios**
 
-Tällä työkalulla hallitaan HTTP-pyyntöjä ja haetaan dataa tietokannasta
+Tällä työkalulla hallitaan HTTP-pyyntöjä ja haetaan dataa tietokannasta.
 #### **Spring**
 
 Spring on animaatiokirjasto, jonka avulla käyttöliittymän elementtien pienet animaatiot määriteltiin.
