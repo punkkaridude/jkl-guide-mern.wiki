@@ -13,5 +13,5 @@ loreem loreem
 
 #### SERVERI JA PASSPORT
 * **Passport**
-Rakensimme kirjautumisjärjestelmämme Passport-väliohjelmistoa käyttäen. 
+* Rakensimme kirjautumisjärjestelmämme Passport-väliohjelmistoa käyttäen. 
 
