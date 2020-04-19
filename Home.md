@@ -23,6 +23,7 @@ React.js on Facebookin kehittäjien toteuttama ja ylläpitämä JavaScript-kirja
 #### **NODE.JS**
 Node.js on avoimeen lähdekoodiin perustuva ohjelmistoalusta, jolla voidaan rakentaa skaalautuvia verkkosovelluksia. Noden avulla JavaScript-koodia voidaan suorittaa suoraan palvelimella ilman erillistä selaimeen upotettua JavaScript-moottoria. Nodeen sisältyy myös laaja NPM-paketinhallinta, joka sisältää valtavan valikoiman erilaisia snippettejä ja apuvälineitä koodaamisen yksinkertaistamiseksi. Noden palvelinta varten kyhäsimme oman server.js -tiedoston johon on määritelty esimerkiksi sovelluksen sisäisiä reittejä, mitä porttia kehitysserveri käyttää ja yhteys luomaamme MongoDB-tietokantaan. 
 
+***
 
 ## Tärkeimpiä NPM-paketteja
 #### **React ja react-dom**
@@ -53,6 +54,7 @@ Tällä työkalulla hallitaan HTTP-pyyntöjä ja haetaan dataa tietokannasta.
 
 Spring on animaatiokirjasto, jonka avulla käyttöliittymän elementtien pienet animaatiot määriteltiin.
 
+***
 
 ## Apuohjelmia ja muuta toimintaa tukevaa 
 #### **Discord**
@@ -73,6 +75,10 @@ Pystytimme projektin aluksi palvelimen DigitalOceaniin tietokannan säilyttämis
 
 Ennen varsinaisten datan lisäyskomponenttien toimimista koetimme myös lisätä dataa tietokantaan JSON-muodossa Insomnian avulla. Tämä tietokannassa näkyvä data oli tärkeää sivun komponenttien yleisen conffailun kanssa, sillä esim. popupeja luodessa oli hyvä saada edes jotain testitietoja näkyville suoraan tietokannasta. 
 
+#### **Heroku**
+Kristian julkaisee herokuun jee jee 
+
+***
 
 ## Pohdintaa ryhmätyöstä
 * [Päiväkirja](https://github.com/punkkaridude/jkl-guide-mern/blob/master/diary.md)
