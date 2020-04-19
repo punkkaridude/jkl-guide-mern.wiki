@@ -1,1 +1,1 @@
-kuva
+![alt text][sovelluksen_rakenne.png]
