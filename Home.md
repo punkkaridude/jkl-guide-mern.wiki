@@ -97,7 +97,20 @@ Mielestämme kommunikointi projektin aikana sujui vallitsevasta koronatilanteest
 Projektin päällikkönä toimi Kristian. Kristianilla oli selkeä ajatus siitä, mitä tehdään, millä tavalla ja miksi tehdään. Kristianin lähtötaso aiheesta oli vahvempi kuin Iinan ja Veetin (react-osaaminen oli täysin keltanokkatasolla), joten otimme projektiin selkeän roolituksen siihen että Kristian toimii työnjohtajana. Iina keskittyi enemmän front endiin ja kirjalliseen ulosantiin, Veeti back endiin ja Kristian toimi fullstack-yleismiehenä ja käytti paljon aikaansa myös keltanokkien neuvomiseen ja avustamiseen. Työnjako voi tuntimääriä tarkastellessa näyttää epäreilulta, mutta yleisellä tasolla projektia tehtiin yhdessä jokaisen tiimin jäsenen taitotaso huomioon ottaen.
 
 #### Mitä parannettavaa
+Projektia olisi voinut tehdä pienemmissä komponenteissa, jotta jokaisen olisi ollut helpompi saada aikaiseksi toimivia osia projektiin. Isojen kokonaisuuksien hallinta sekoitti välillä päätä turhautumiseen asti. Haukkasimme varsin suuren palan aiemman kurssin suunnitelman pohjalta, mutta lopulta valmiista sovelluksesta putosi pois vain suunniteltu foorumiosio. Aina toki voi parantaa koodin kommentoinnin tarkkuudessa ja koodin yleisessä siisteydessä ja koodien rakenteissa. 
 
 #### Arvosanaehdotukset
+
+**Arvosana lopputuloksesta**
+Arvioimme koko sovelluksen arvosanalla 5, sillä se käyttää erilaisia asiakas- ja palvelinpään tekniikoita laajasti. Otimme käyttöön MERN-stackin, jota ei olla käyty varsinaisesti läpi millään opintojaksolla. Tämä antoi haastetta projektiin.
+Sovelluksen käyttöliittymä näyttää kivalta ja toimii käyttäjälle riittävän hyvin ottaen huomioon sen, miten lyhyt aika projektin tekemiseen oli varattu. 
+
+**Henkilökohtaiset arvosanat**
+
+Kristian: **5**
+Kristianilla on harrastuneisuutta aiheeseen ja se näkyi vahvasti koko projektin alusta loppuun. Kristianin arvosanaa vahvistaa myös se, että hän osasi auttaa tiimin jäseniä ratkaisemaan eteen tulleita vaikeuksia.
+
+Iina ja Veeti: **4**
+Lähtötaso oli huomattavasti matalampi ja monta tekniikkaa täytyi opetella aivan nollasta alkaen. Aikaansaannokset eivät olleet niin suuria ja näyttäviä, mutta molemmat tiimin jäsenet olivat sitkeästi mukana tekemisessä ja oppivat matkan varrella paljon uutta. 
 
 
