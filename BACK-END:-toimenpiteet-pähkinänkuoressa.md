@@ -14,9 +14,7 @@ Privateroutessa luodaan yksityinen reitti, johon on pääsy vaan AuthContextissa
 Myös tässä komponentissa hyödynnetään AuthContextissa tapahtuvaa käyttäjän kirjautumistodennusta. PublicRoute on julkinen reitti kirjautumattomille käyttäjille. PublicRoute suojaa myös sitä, ettei kirjautunut käyttäjä pysty navigoitumaan esimerkiksi login- tai rekisteröintisivulle kirjautumatta ensin ulos tunnukseltaan. Myös tässä komponentissa on määritelty uudelleenohjaus etusivulle, jos kirjautunut käyttäjä navigoituu julkisen suojauksen omaaville reiteille.
 
 #### **Authservice.jsx**
-AuthService.jsx pitää sisällään käyttäjän autentikointiin liittyviä yleisiä määrityksiä. Authservicen login-ominaisuudessa Passport tarkastaa esimerkiksi sen, täsmäävätkö käyttäjän antama käyttäjätunnus ja salasana toisiinsa. 
-**Register jne KRISTIAN HELP** 
-
+AuthService.jsx pitää sisällään käyttäjän autentikointiin liittyvät functiot, joissa toteutetaan kyselyt autentikointiin liittyen. Service tiedostossa tavallaan yhdistetään backendissä määritetyt toiminnot frontendin kanssa. Esim. login-funktiossa otetaan parametrina saadut käyttäjätiedot ja lähetetään ne autentikointi palvelimelle.
 ***
 
 ### MALLIT (Models)
@@ -27,6 +25,6 @@ Isossa osassa malleissa kentän täytön pakollisuuteen on viitattu avainsanalla
 ***
 
 ### REITIT (Routes)
-loreem loreem
+Backendissä on määritetty routes-kansio, joka sisältää kaikki tarvittavat määrtykset sille kuinka clientin requesteihin vastataan kussakin URL:ssa. Sovelluksessamme on käytössä user-route, joka käsittelee käyttäjän tekemät kyselyt, faq-route, joka käsittelee faq-sivun kyselyt, favorites-route, jonka kautta käsitellään favorite-sivun 
 
 
