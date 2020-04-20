@@ -88,9 +88,12 @@ Sovelluksemme julkaistiin Herokussa. Heroku on pilvessä toimiva, useita eri ohj
 #### Ajankäyttö ja tekemisen dokumentointi
 Aikaa projektin toteuttamiseen alusta loppuun kului 3.3.-21.4. välisenä aikana melkein 300 tuntia. Kristian tykitteli työn parissa lähemmäs 120 tuntia, Iinalla tunnit lähestyivät 95 tuntia ja Veetilläkin vaadittu 81 tunnin rajapyykki  ylittyi. Tarkempi erittely projektiin käytetyistä resursseista löytyy [täältä](https://teams.microsoft.com/_#/xlsx/viewer/teams/https:~2F~2Fjamkstudent.sharepoint.com~2Fsites~2FVeetijaosagootit-Web-projekti2~2FShared%20Documents~2FWeb-projekti%202~2Fresurssit-projekti2.xlsx?).
 
-Erittelimme myös tarkemmin päiväkohtaista projektin edistymistä Gitin päiväkirjaan, joka löytyy [täältä](https://github.com/punkkaridude/jkl-guide-mern/blob/master/diary.md). Kommentoimme myös ohjelmakoodia ajantasaisesti projektin edetessä. Muu projektin dokumentointi suoritettiin tässä nimenomaisessa Gitin wiki-osiossa. 
+Erittelimme myös tarkemmin päiväkohtaista projektin edistymistä Gitin päiväkirjaan, joka löytyy [täältä](https://github.com/punkkaridude/jkl-guide-mern/blob/master/diary.md). Kommentoimme myös ohjelmakoodia ajantasaisesti projektin edetessä. Muu projektin dokumentointi suoritettiin tässä nimenomaisessa Gitin wiki-osiossa.
 
-#### Kommunikointi
+#### Onglematilanteita julkaisussa
+Heroku-palvelua käyttäessämme julkaisun yhteydessä ilmeni palvelun kaatuilua, jota ei tapahtunut ennen julkaisua. Yrittäessämme poistaa tai lisätä tietoa tietokannassa, palvelu kaatui ja näytti vain JSON-tiedostossa olevat tiedot.
+
+#### Kommunikointi 
 Mielestämme kommunikointi projektin aikana sujui vallitsevasta koronatilanteesta huolimatta hyvin. Vaikka emme pystyneet tapaamaan toisiamme projektin tiimoilta kertaakaan, sovimme joka viikolle vähintään kaksi päivää, jolloin toimimme projektin äärellä yhteisesti Discordin kautta. Projektin lähestyessä loppuaan tihensimme viimeisellä viikolla tapaamisten määrää useampaan kertaan viikossa. Myös MS teams toimi hyvin ajantasaisena välineenä esimerkiksi siinä, jos tapaamisten aikatauluista oli tarvetta sopia tai projektitapaamisten ulkopuolella ilmeni kysymyksiä projektista. Myös omalla ajalla tehdyistä toimenpiteistä on pidetty tiimiä ajan tasalla mahdollisimman tarkasti, jotta jokainen tiimin jäsen tietäisi missä mennään ja mitä on tehty. Myös edellämainittu dokumentointi on ollut tärkeä osa kommunikaatiota. 
 
 #### Työn jakautuminen
