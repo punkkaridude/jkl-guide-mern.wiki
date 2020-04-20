@@ -20,7 +20,7 @@ AuthService.jsx pitää sisällään käyttäjän autentikointiin liittyviä yle
 ***
 
 ### MALLIT (Models)
-Malleissa myödynnetään Mongoose-npm:ää. Kussakin mallissa tehdään mongoosea varten oma schema, jossa rakennetaan pohja sille, missä muodossa annettu data syötetään tietokantaan. Oikeastaan kaikissa sovelluksemme malleissa (faq.model.js, favorites.model.js, service.model.js, user.model.js) on hyvin samankaltainen rakenne joissa data syötetään pääosin stringeinä ja numeroina, mukana on toki myös muutama boolean ja datekin. 
+Malleissa hyödynnetään Mongoose-npm:ää. Kussakin mallissa tehdään mongoosea varten oma schema, jossa rakennetaan pohja sille, missä muodossa annettu data syötetään tietokantaan. Oikeastaan kaikissa sovelluksemme malleissa (faq.model.js, favorites.model.js, service.model.js, user.model.js) on hyvin samankaltainen rakenne joissa data syötetään pääosin stringeinä ja numeroina, mukana on toki myös muutama boolean ja datekin. 
 
 Isossa osassa malleissa kentän täytön pakollisuuteen on viitattu avainsanalla "required". Tämä määrittää sen, että esimerkiksi rekisteröityneellä käyttäjällä on oltava käyttäjänimi ja salasana. Tietokantaan lähetettävä salasana hashataan bcrypt-npm:n avulla sellaiseen muotoon, ettei se näy edes tietokantaa tarkastellessa kenellekkään plaintext-muodossa. Bcrypt tarkistaa myös sen, että annettu salasana on vahvistettu ilman kirjoitusvirheitä ennen käyttäjän lisäämistä tietokantaan. 
 
