@@ -1,6 +1,6 @@
 # BACKEND-toimenpiteet pähkinänkuoressa
 
-### KOMPONENTIT (Components)
+#### KOMPONENTIT (Components)
 
 #### **AuthContext.jsx**
 Tässä komponentissa on hyödynnetty Reactin omaa createContext()-funktiota, joka luo "kontekstin". Kontekstin tarkoituksena on tiedonsiirto koko komponenttipuun läpi automaattisesti kaikille käyttäjille.
