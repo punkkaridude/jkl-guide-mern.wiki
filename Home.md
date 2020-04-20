@@ -107,10 +107,14 @@ Sovelluksen käyttöliittymä näyttää kivalta ja toimii käyttäjälle riitt�
 
 **Henkilökohtaiset arvosanat**
 
-Kristian: **5**
+Kristian: 
+
+**5**
 Kristianilla on harrastuneisuutta aiheeseen ja se näkyi vahvasti koko projektin alusta loppuun. Kristianin arvosanaa vahvistaa myös se, että hän osasi auttaa tiimin jäseniä ratkaisemaan eteen tulleita vaikeuksia.
 
-Iina ja Veeti: **4**
+Iina ja Veeti: 
+
+**4**
 Lähtötaso oli huomattavasti matalampi ja monta tekniikkaa täytyi opetella aivan nollasta alkaen. Aikaansaannokset eivät olleet niin suuria ja näyttäviä, mutta molemmat tiimin jäsenet olivat sitkeästi mukana tekemisessä ja oppivat matkan varrella paljon uutta. 
 
 
