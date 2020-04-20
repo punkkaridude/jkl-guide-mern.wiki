@@ -103,8 +103,6 @@ Projektia olisi voinut tehdä pienemmissä komponenteissa, jotta jokaisen olisi 
 
 Arvioimme koko sovelluksen arvosanalla **5**, sillä se käyttää erilaisia asiakas- ja palvelinpään tekniikoita laajasti. Otimme käyttöön MERN-stackin, jota ei olla käyty varsinaisesti läpi millään opintojaksolla. Tämä antoi haastetta projektiin. Sovelluksen käyttöliittymä näyttää kivalta ja toimii käyttäjälle riittävän hyvin ottaen huomioon sen, miten lyhyt aika projektin tekemiseen oli varattu. 
 
-**Henkilökohtaiset arvosanat**
-
 Kristian: 
 
 Ehdotamme Kristianille arvosanaa 5.
@@ -115,4 +113,6 @@ Iina ja Veeti:
 Ehdotamme Iinalle ja Veetille arvosanaa 4.
 Lähtötaso oli huomattavasti matalampi ja monta tekniikkaa täytyi opetella aivan nollasta alkaen. Aikaansaannokset eivät olleet niin suuria ja näyttäviä, mutta molemmat tiimin jäsenet olivat sitkeästi mukana tekemisessä ja oppivat matkan varrella paljon uutta. 
 
+
+***
 
