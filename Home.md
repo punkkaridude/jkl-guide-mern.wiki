@@ -91,7 +91,7 @@ Aikaa projektin toteuttamiseen alusta loppuun kului 3.3.-21.4. välisenä aikana
 Erittelimme myös tarkemmin päiväkohtaista projektin edistymistä Gitin päiväkirjaan, joka löytyy [täältä](https://github.com/punkkaridude/jkl-guide-mern/blob/master/diary.md). Kommentoimme myös ohjelmakoodia ajantasaisesti projektin edetessä. Muu projektin dokumentointi suoritettiin tässä nimenomaisessa Gitin wiki-osiossa.
 
 #### Onglematilanteita julkaisussa
-Heroku-palvelua käyttäessämme julkaisun yhteydessä ilmeni palvelun kaatuilua, jota ei tapahtunut ennen julkaisua. Yrittäessämme poistaa tai lisätä tietoa tietokannassa, palvelu kaatui ja näytti vain JSON-tiedostossa olevat tiedot.
+Heroku-palvelua käyttäessämme julkaisun yhteydessä ilmeni palvelun kaatuilua, jota ei tapahtunut ennen julkaisua. Yrittäessämme poistaa tai lisätä tietoa tietokannassa, palvelu kaatui ja näytti vain JSON-tiedostossa olevat tiedot. 
 
 #### Kommunikointi 
 Mielestämme kommunikointi projektin aikana sujui vallitsevasta koronatilanteesta huolimatta hyvin. Vaikka emme pystyneet tapaamaan toisiamme projektin tiimoilta kertaakaan, sovimme joka viikolle vähintään kaksi päivää, jolloin toimimme projektin äärellä yhteisesti Discordin kautta. Projektin lähestyessä loppuaan tihensimme viimeisellä viikolla tapaamisten määrää useampaan kertaan viikossa. Myös MS teams toimi hyvin ajantasaisena välineenä esimerkiksi siinä, jos tapaamisten aikatauluista oli tarvetta sopia tai projektitapaamisten ulkopuolella ilmeni kysymyksiä projektista. Myös omalla ajalla tehdyistä toimenpiteistä on pidetty tiimiä ajan tasalla mahdollisimman tarkasti, jotta jokainen tiimin jäsen tietäisi missä mennään ja mitä on tehty. Myös edellämainittu dokumentointi on ollut tärkeä osa kommunikaatiota. 
@@ -106,7 +106,7 @@ Projektia olisi voinut tehdä pienemmissä komponenteissa, jotta jokaisen olisi 
 
 Arvioimme koko sovelluksen arvosanalla **5**, sillä se käyttää erilaisia asiakas- ja palvelinpään tekniikoita laajasti. Otimme käyttöön MERN-stackin, jota ei olla käyty varsinaisesti läpi millään opintojaksolla. Tämä antoi haastetta projektiin. Sovelluksen käyttöliittymä näyttää kivalta ja toimii käyttäjälle riittävän hyvin ottaen huomioon sen, miten lyhyt aika projektin tekemiseen oli varattu. 
 
-_Kristian: _
+_Kristian:_
 
 Ehdotamme Kristianille arvosanaa 5.
 Kristianilla on harrastuneisuutta aiheeseen ja se näkyi vahvasti koko projektin alusta loppuun. Kristianin arvosanaa vahvistaa myös se, että hän osasi auttaa tiimin jäseniä ratkaisemaan eteen tulleita vaikeuksia.
