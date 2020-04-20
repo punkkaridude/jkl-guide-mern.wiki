@@ -25,6 +25,7 @@ Isossa osassa malleissa kentän täytön pakollisuuteen on viitattu avainsanalla
 ***
 
 ### REITIT (Routes)
-Backendissä on määritetty routes-kansio, joka sisältää kaikki tarvittavat määrtykset sille kuinka clientin requesteihin vastataan kussakin URL:ssa. Sovelluksessamme on käytössä user-route, joka käsittelee käyttäjän tekemät kyselyt, faq-route, joka käsittelee faq-sivun kyselyt, favorites-route, jonka kautta käsitellään favorite-sivun 
+Backendissä on määritetty routes-kansio, joka sisältää kaikki tarvittavat määrtykset sille kuinka clientin requesteihin vastataan kussakin URL:ssa. Sovelluksessamme on käytössä user-route, joka käsittelee käyttäjän tekemät kyselyt, faq-route, joka käsittelee faq-sivun kyselyt, favorites-route, jonka kautta käsitellään favorite-sivun kyselyt kuten favoriteihin lisääminen ja poistaminen sekä service-route, jossa käsitellään palveluiden kyselyt lisäämisestä ja kaikkien palveluiden näyttämisestä.
+
 
 
