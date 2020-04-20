@@ -85,8 +85,10 @@ Sovelluksemme julkaistiin Herokussa. Heroku on pilvessä toimiva, useita eri ohj
 
 ## Pohdintaa projektista
 
-#### Ajankäyttö
-* [Päiväkirja](https://github.com/punkkaridude/jkl-guide-mern/blob/master/diary.md)
+#### Ajankäyttö ja tekemisen dokumentointi
+Aikaa projektin toteuttamiseen alusta loppuun kului 3.3.-21.4. välisenä aikana melkein 300 tuntia. Kristian tykitteli työn parissa lähemmäs 120 tuntia, Iinalla tunnit lähestyivät 95 tuntia ja Veetilläkin vaadittu 81 tunnin rajapyykki  ylittyi. Tarkempi erittely projektiin käytetyistä resursseista löytyy [täältä](https://teams.microsoft.com/_#/xlsx/viewer/teams/https:~2F~2Fjamkstudent.sharepoint.com~2Fsites~2FVeetijaosagootit-Web-projekti2~2FShared%20Documents~2FWeb-projekti%202~2Fresurssit-projekti2.xlsx?).
+
+Erittelimme myös tarkemmin päiväkohtaista projektin edistymistä Gitin päiväkirjaan, joka löytyy [täältä](https://github.com/punkkaridude/jkl-guide-mern/blob/master/diary.md).
 
 #### Kommunikointi
 
