@@ -33,7 +33,7 @@ Node.js on avoimeen lähdekoodiin perustuva ohjelmistoalusta, jolla voidaan rake
 #### **React ja react-dom**
 
 React-pakettia käytetään react-komponenttien määrittelemisessä. Tämän lisäksi asennettu react-dom hallitsee verkkosivulla näkyviä DOM-elementtejä.
-#### **MapGL**
+#### **React-map-gl**
 
 Tätä pakettia käytetään sivuston MapBox-karttaelementin näyttämisessä.
 #### **Bootstrap**
