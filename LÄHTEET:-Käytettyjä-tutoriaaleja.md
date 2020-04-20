@@ -2,5 +2,10 @@
 * [Udemy: React JS Frontend Web Development for Beginners](https://www.udemy.com/course/react-tutorial/)
 * [Youtube: Learn the MERN Stack - Full Tutorial (MongoDB, Express, React, Node.js)](https://www.youtube.com/watch?v=7CqJlxBYj-M)
 * [Youtube: React JS crash course](https://www.youtube.com/watch?v=sBws8MSXN7A)
+* [Medium: Learn the MERN Stack](https://medium.com/@beaucarnes/learn-the-mern-stack-by-building-an-exercise-tracker-mern-tutorial-59c13c1237a1)
 * [Youtube: Simple Animations In React](https://www.youtube.com/watch?v=S8yn3-WpVV8)
-
+* [Youtube: Mern Stack Tutorial](https://www.youtube.com/watch?v=H15hpteBdL8&list=PLvTjg4siRgU0HS3cANo7KZ52Wkud083TL)
+* [Youtube: Updating records](https://www.youtube.com/watch?v=Hu3m6gBcrnA&t)
+* [Youtube: Updating and deleting data](https://www.youtube.com/watch?v=-JcgwLIh0Z4&t)
+* [Postronx: React MERN Stack app Tutorial](https://www.positronx.io/react-mern-stack-crud-app-tutorial/
+)
