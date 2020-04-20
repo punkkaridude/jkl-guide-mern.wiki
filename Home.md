@@ -76,7 +76,7 @@ MongoDB Compass on oivallinen työkalu Puttyn avulla luomamme tietokannan tarkas
 #### **Digital Ocean**
 
 Pystytimme projektin aluksi palvelimen DigitalOceaniin tietokannan säilyttämistä varten ja loimme sen käyttöä varten myös private keyn, jotta autentikointi onnistuisi sen avulla. Loimme Digital Oceaniin myös kullekin henkilökohtaiset käyttäjätunnukset ja salasanat. Digital Oceanin turvallisuuden kanssa meinasi olla pientä häikkää ja saimme useampaankin kertaan tietoa siitä, että palvelintamme olisi käytetty epäilyttävään toimintaan. Lopulta suojasimme tietokantaa ottamalla myös palomuuri käyttöön.
-
+#### **Insomnia**
 Ennen varsinaisten datan lisäyskomponenttien toimimista koetimme myös lisätä dataa tietokantaan JSON-muodossa Insomnian avulla. Tämä tietokannassa näkyvä data oli tärkeää sivun komponenttien yleisen conffailun kanssa, sillä esim. popupeja luodessa oli hyvä saada edes jotain testitietoja näkyville suoraan tietokannasta. 
 #### **Heroku**
 Sovelluksemme julkaistiin Herokussa. Heroku on pilvessä toimiva, useita eri ohjelmointikieliä tukeva niin kutsuttu polyglot-alusta, joka sisältää myös useita ominaisuuksia jotka tukevat ohjelmien devaamista. Sovelluksellemme generoitiin uniikki domain osoitteeseen http://https://jklguide.herokuapp.com/.
