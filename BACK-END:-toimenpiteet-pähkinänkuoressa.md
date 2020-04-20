@@ -30,4 +30,7 @@ Backendissä on määritetty routes-kansio, joka sisältää kaikki tarvittavat 
 
 ***
 
+### Passport ja JWT
+Athentikointiin ja istunnonhallintaan käytimme JSON Web Token:ia ja Passport-autentikointi väliohjelmistoa. Käyttäjän kirjautuessa passport tarkastaa onko tietokannassa kyseistä käyttäjää ja onko sen salana validi, jos on se palauttaa käyttäjän tiedot. JWT:n avulla luodaan kirjautuneelle käyttäjälle access_token, joka toimii autentikoinnissa. Käyttäjän tietoja voidaan käyttää aina requesteissa, koska ne löytyvät aina request-headerista.
 
+***
