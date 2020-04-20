@@ -74,7 +74,6 @@ Talletimme kaiken työhön liittyvän koodin sekä dokumentaation Kristianin Git
 
 MongoDB Compass on oivallinen työkalu Puttyn avulla luomamme tietokannan tarkasteluun ja sen sisältävien tietojen reaaliaikaiseen muokkaukseen. MongoDB Compassilla pystyimme myös nopeasti demottamaan sivulla olevia toimintoja esim. käyttäjän ja palveluitten lisäyksen osalta, sillä onnistuneesti lisätty data tuli Compassiin näkyviin heti kun toiminto oli tehty. Myös dataan lipsahtaneitten kirjoitusvirheitten korjaaminen tätä kautta oli nopeaa!
 #### **Digital Ocean**
-
 Pystytimme projektin aluksi palvelimen DigitalOceaniin tietokannan säilyttämistä varten ja loimme sen käyttöä varten myös private keyn, jotta autentikointi onnistuisi sen avulla. Loimme Digital Oceaniin myös kullekin henkilökohtaiset käyttäjätunnukset ja salasanat. Digital Oceanin turvallisuuden kanssa meinasi olla pientä häikkää ja saimme useampaankin kertaan tietoa siitä, että palvelintamme olisi käytetty epäilyttävään toimintaan. Lopulta suojasimme tietokantaa ottamalla myös palomuuri käyttöön.
 
 Ennen varsinaisten datan lisäyskomponenttien toimimista koetimme myös lisätä dataa tietokantaan JSON-muodossa Insomnian avulla. Tämä tietokannassa näkyvä data oli tärkeää sivun komponenttien yleisen conffailun kanssa, sillä esim. popupeja luodessa oli hyvä saada edes jotain testitietoja näkyville suoraan tietokannasta. 
